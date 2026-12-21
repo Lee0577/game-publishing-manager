@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Checks</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\GamePublishing\GlobalUsings.cs" Link="App\GlobalUsings.cs" />
+    <Compile Include="..\GamePublishing\Exceptions\**\*.cs" Link="App\Exceptions\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\GamePublishing\Interfaces\**\*.cs" Link="App\Interfaces\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\GamePublishing\Models\**\*.cs" Link="App\Models\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\GamePublishing\Services\**\*.cs" Link="App\Services\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\GamePublishing\Utils\**\*.cs" Link="App\Utils\%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="..\GamePublishing\Data\**\*.cs" Link="App\Data\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.104.2" />
+  </ItemGroup>
+
+</Project>
